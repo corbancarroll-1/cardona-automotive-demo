@@ -12,7 +12,7 @@ Demo website concept for **Cardona's Automotive** (Cardona Automotive Services I
 Texas county-road sign: Zilla Slab + Public Sans, highway green, caliche white, sign yellow.
 
 ## Photos
-None yet (Chrome went offline before they were pulled). The road-sign art is a placeholder marked `PHOTO SLOT`; the Google Maps listing has shop photos to use.
+From the public Google Maps listing (office sign, lot, lobby). Swap for the owner's own or get permission before launch.
 
 ## To confirm (marked * on the site)
 - 10+ years; A/C and maintenance services; the TX-29 / CR 106 route; "Se habla español".

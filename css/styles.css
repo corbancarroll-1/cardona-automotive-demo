@@ -166,3 +166,12 @@ h3{font-size:1.35rem}
   .sign-wrap{display:none}
 }
 @media (max-width:560px){.svc-grid,.rev-grid{grid-template-columns:1fr}}
+
+.hero-photo{margin:0;justify-self:center;transform:rotate(1.5deg);background:#fff;padding:10px;box-shadow:0 20px 40px rgba(0,0,0,.3);max-width:380px}
+.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.photo-pair{padding:0 0 clamp(3rem,6vw,5rem)}
+.pair{display:grid;grid-template-columns:1.6fr 1fr;gap:1.25rem}
+.pair figure{margin:0}.pair img{width:100%;height:clamp(260px,32vw,440px);object-fit:cover;border-radius:16px}
+.pair figcaption{color:var(--muted);font-size:.92rem;padding-top:.5rem}
+@media (max-width:900px){.hero-photo{display:none}}
+@media (max-width:600px){.pair{grid-template-columns:1fr}}
